@@ -5,3 +5,27 @@ body {
   background-color: #f4f4f4;
   color: #333333;
 }
+
+#main-header {
+    background-color: #1f2937;
+    padding: 20px;
+}
+
+#main-header ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+#main-header a {
+   color: white;
+   text-decoration: none;
+   font-weight: bold;
+}
+
+#main-header a:hover {
+    color: #60a5fa;
+}
