@@ -29,3 +29,42 @@ body {
 #main-header a:hover {
     color: #60a5fa;
 }
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+#introduction {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#introduction h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+#introduction h2 {
+    color: #2563eb;
+}
+
+#introduction blockquote {
+    font-style: italic;
+    color: #555555;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: #1d4ed8;
+}
