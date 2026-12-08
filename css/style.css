@@ -68,3 +68,52 @@ main {
 .cta-button:hover {
     background-color: #1d4ed8;
 }
+
+section {
+    margin-bottom: 40px;
+}
+
+#education h2,
+#work-experience h2,
+#skills h2 {
+    border-bottom: 2px solid #2563eb;
+    padding-bottom: 10px;
+}
+
+#education h3,
+#work-experience h3 {
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+#education p,
+#work-experience p {
+    line-height: 1.6;
+}
+
+.skills-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.skill {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    flex: 1;
+}
+
+.skill img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+
+footer {
+    background-color: #1f2937;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
