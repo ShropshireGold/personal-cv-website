@@ -117,3 +117,38 @@ footer {
     text-align: center;
     padding: 20px;
 }
+
+#contact-me {
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: white;
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+}
+
+#contactForm label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+#contactForm input,
+#contactForm select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #aaaaaa;
+  box-sizing: border-box;
+}
+
+#submit {
+  background-color: #0067b8;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+}
+
+#submit:hover {
+  background-color: #004f8c;
+}
